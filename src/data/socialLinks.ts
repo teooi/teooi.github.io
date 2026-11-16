@@ -1,13 +1,12 @@
 export interface SocialLink {
   label: string;
-  url: string;
+  url?: string;
   icon?: string;
 }
 
 export const socialLinks: SocialLink[] = [
   {
     label: "timototar@ucsd.edu",
-    url: "mailto:timototar@ucsd.edu",
   },
   {
     label: "GitHub",
@@ -16,6 +15,6 @@ export const socialLinks: SocialLink[] = [
   },
   {
     label: "CV",
-    url: "https://drive.google.com/file/d/1Rd-rzM0iiEYyrh-PNuChbbMX3nMb9_Tl/view?usp=sharing",
+    url: "https://drive.google.com/file/d/1paf_-BwwORvBexC-92ADn12ln9pIVUKX/view?usp=sharing",
   },
 ];

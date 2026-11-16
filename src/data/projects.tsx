@@ -28,26 +28,26 @@ export const projects: Project[] = [
     links: [
       { label: "code", url: "https://github.com/teooi/CortexDecoder" },
       {
-        label: "bioRxiv",
+        label: "preprint",
         url: "https://doi.org/10.64898/2026.10.09.757766",
       },
       {
         label: "poster",
-        url: "https://drive.google.com/file/d/1fbCDnrquN5EzsVc_aAajWg3u6BkfitwK/view?usp=sharing",
+        url: "https://drive.google.com/file/d/1Cwvoud904ZXdI_kuEOJlNcjCXdmTDGe5/view?usp=sharing",
       },
     ],
   },
   {
-    title: "BRAID: Brain Representation to Artificial Image via Diffusion",
+    title: "Brain Representation to Artificial Image via Diffusion",
     description: (
       <>
-        A cross-modal fMRI-to-image reconstruction model that generates images
-        from brain activity using a diffusion-based generative pipeline.
+        Maps fMRI feature vectors to an initial latent with an MLP encoder,
+        then decodes it into an image with a latent diffusion model.
         <br /> <br />
         <i>San Diego Undergraduate Tech Conference (SDUTC), 2025.</i>
       </>
     ),
-    image: "/images/braid2.png",
+    image: "/images/braid3.png",
     links: [
       { label: "code", url: "https://github.com/teooi/BRAID" },
       {

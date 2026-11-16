@@ -82,7 +82,11 @@ export default function AboutSection() {
 
         <div className="links-container mt-4">
           {socialLinks.map((link) =>
-            link.icon ? (
+            !link.url ? (
+              <span key={link.label} className="mr-4">
+                {link.label}
+              </span>
+            ) : link.icon ? (
               <a key={link.label} href={link.url} className="mr-4">
                 <img
                   src={link.icon}
@@ -95,12 +99,8 @@ export default function AboutSection() {
                 key={link.label}
                 href={link.url}
                 className="mr-4"
-                target={link.url.startsWith("mailto:") ? undefined : "_blank"}
-                rel={
-                  link.url.startsWith("mailto:")
-                    ? undefined
-                    : "noopener noreferrer"
-                }
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {link.label}
               </a>
