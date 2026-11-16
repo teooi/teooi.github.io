@@ -17,9 +17,10 @@ export const projects: Project[] = [
     title: "CortexDecoder: fMRI-to-Image Reconstruction from Cortical Flatmaps",
     description: (
       <>
-        An fMRI-to-image reconstruction framework that decodes 2D cortical
-        flatmaps with a vision transformer, mapping brain activity to semantic
-        and low-level image features that guide a diffusion model.
+        An fMRI-to-image reconstruction framework that encodes 2D cortical
+        flatmaps with a frozen CortexMAE, maps the brain tokens to semantic and
+        low-level image features with two lightweight cross-attention bridges,
+        and generates the image with a frozen SDXL-unCLIP.
         <br /> <br />
         <i><b>T. Imoto-Tar</b>, M. Fung, A. Gurha. bioRxiv, 2026.</i>
       </>
