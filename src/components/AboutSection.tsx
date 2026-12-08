@@ -65,7 +65,7 @@ export default function AboutSection() {
           >
             Kyoto University
           </a>{" "}
-          in Prof. F. Ueda's algebra seminar at{" "}
+          in Prof. F. Ueda's abstract algebra seminar at{" "}
           <a
             href="https://www.kurims.kyoto-u.ac.jp/en/"
             target="_blank"
